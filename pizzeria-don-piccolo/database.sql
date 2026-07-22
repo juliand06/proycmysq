@@ -24,7 +24,6 @@ CREATE TABLE ingredientes (
     stock_minimo DECIMAL(10, 2) NOT NULL DEFAULT 100,
     costo_unitario DECIMAL(10, 2) NOT NULL
 );
-
 -- Tabla de pizzas
 CREATE TABLE pizzas (
     id_pizza INT AUTO_INCREMENT PRIMARY KEY,
