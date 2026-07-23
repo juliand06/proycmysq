@@ -85,7 +85,6 @@ p.id_pedido,
     c.telefono,
     p.estado,
     p.fecha_pedido
-
 from pedidos p
 JOIN clientes c ON p.id_cliente = c.id_cliente
 WHERE p.estado IN ('pendiente', 'en preparacion')
